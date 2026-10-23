@@ -112,8 +112,8 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
             ),
             const SizedBox(height: 14),
             DropdownButtonFormField<int>(
-              value: _categoryId,
-              decoration: AppTheme.input('Kategori'),
+  		initialValue: _categoryId,
+  		decoration: AppTheme.input('Kategori'),
               hint: const Text('Pilih kategori'),
               items: categories.map((c) => DropdownMenuItem<int>(value: c.id, child: Text(c.nama))).toList(),
               onChanged: (v) => setState(() => _categoryId = v),
